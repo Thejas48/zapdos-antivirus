@@ -1,0 +1,4 @@
+{
+  "name": "Zapdos Anti Virus",
+  "description": "A web-based application that simulates a modern Windows antivirus interface. It includes features like a dashboard, a mock virus scan, and AI-powered threat analysis using the Zapdos engine to provide information on simulated threats."
+}
